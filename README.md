@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @arya-satwika
-- 👀 I’m interested in bitches and hoes
-- 🌱 I’m currently learning jackshit
-- 💞️ I’m looking to collaborate on a gambling site
+- 👀 I’m interested in: bitches and hoes
+- 🌱 I’m currently learning: jackshit
+- 💞️ I’m looking to collaborate on a: gambling site
 - 😄 Pronouns: hand/some
 - ⚡ Fun fact: im short
 
