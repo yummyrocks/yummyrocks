@@ -1,5 +1,5 @@
 
-[Image](github%20bg.webp)
+![Image](github%20bg.webp)
 
 - 👋 Hi, I’m @arya-satwika
 - 👀 I’m interested in: bitches and hoes
